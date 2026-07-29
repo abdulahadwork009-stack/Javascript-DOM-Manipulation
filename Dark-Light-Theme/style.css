@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.container button{
+    padding: 20px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    background-color: rgb(236, 242, 247);
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+body.change-mode{
+    background-color: black;
+}
+body.change-mode .container button{
+    background-color: #333;
+    color: white;
+}

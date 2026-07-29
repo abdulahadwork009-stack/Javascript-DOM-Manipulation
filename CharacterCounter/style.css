@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(224, 235, 232);
+}
+
+.container{
+    width: 20%;
+    height: 60%;
+    background-color: rgb(150, 149, 167);
+    border-radius: 4%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; 
+    align-items: center;
+}
+.container h1{
+    color: rgb(255, 255, 255);
+}
+#textcount{
+    color: aliceblue;
+     font-weight: bold;
+}
+
+#textarea{
+    max-width: 85%;
+    height: 70%;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 14px;
+}

@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(235, 234, 234);
+    height: 100vh;
+  
+}
+.container{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container button{
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 7px;
+    border: none;
+    font-size: 25px;
+    background-color: rgb(194, 194, 199);
+}
+.container button:hover{
+    background-color: rgb(155, 151, 151);
+}
